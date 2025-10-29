@@ -1,0 +1,43 @@
+<index.html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contatti e Link Utili</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px 20px;
+      background-color: #f8f9fa;
+    }
+    h1 {
+      color: #333;
+    }
+    .button {
+      display: block;
+      width: 250px;
+      margin: 15px auto;
+      padding: 15px 20px;
+      font-size: 1.2em;
+      color: white;
+      text-decoration: none;
+      border-radius: 50px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.1s ease, background-color 0.2s ease;
+    }
+    .button:hover {
+      transform: scale(1.05);
+    }
+    .call {
+      background-color: #e53935;
+    }
+    .site {
+      background-color: #1976d2;
+    }
+    .instagram {
+      background-color: #e4405f;
+    }
+    .other {
+      background-color: #43a047;
+    }
